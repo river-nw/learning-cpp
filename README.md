@@ -27,4 +27,5 @@ cpp-programming-notes/
 
 **Language:** C++  
 **Total Lectures:** 74  
+**Reference to old notes:** [Link](https://github.com/river-nw/cpp-programming-notes)  
 **Playlist:** [Link](https://www.youtube.com/playlist?list=PLu0W_9lII9agpFUAlPFe_VNSlXW5uE0YL)
