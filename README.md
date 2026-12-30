@@ -5,7 +5,7 @@ A collection of notes covering all 74 lectures of my C++ programming course. The
 ### Repository Structure
 
 ```text
-cpp-programming-notes/
+learning-cpp/
 │
 ├── utchten/          # Lectures 01–10
 ├── utchtwenty/       # Lectures 11–20
