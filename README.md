@@ -17,7 +17,7 @@ cpp-programming-notes/
 └── utchsevfour/      # Lectures 71–74
 ```
 
-## Purpose
+### Purpose
 
 - maintained organised notes for each lecture.
 - keeps concepts and code examples accessible for future reference.
@@ -25,6 +25,6 @@ cpp-programming-notes/
 
 ---
 
-**Language:** C++
-**Total Lectures:** 74
+**Language:** C++  
+**Total Lectures:** 74  
 **Playlist:** [Link](https://www.youtube.com/playlist?list=PLu0W_9lII9agpFUAlPFe_VNSlXW5uE0YL)
